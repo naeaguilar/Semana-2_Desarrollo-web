@@ -3,58 +3,223 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Desarrollo Web - Semana 2</title>
+    <title>Dulce Tentación - Postres artesanales</title>
 
-    <!-- Estilos básicos para mejorar la apariencia -->
+    <!-- Estilos de la página -->
     <style>
         body {
             font-family: Arial, sans-serif;
-            background-color: #fdcefa;
-            color: #000000;
             margin: 0;
-            padding: 40px 20px;
-            text-align: center;
+            background-color: #f9dfee;
+            color: #0a0a0a;
+            line-height: 1.6;
         }
 
-        h1 {
-            color: #f35aa1;
-            margin-bottom: 10px;
+        header {
+            background-color: hsl(325, 50%, 56%);
+            color: rgb(255, 213, 238);
+            text-align: center;
+            padding: 25px 10px;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 34px;
+        }
+
+        header p {
+            margin: 5px 0 0 0;
+        }
+
+        nav {
+            background-color: #dd78ae;
+            text-align: center;
+            padding: 12px;
+        }
+
+        nav a {
+            color: rgb(255, 206, 254);
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        .contenedor {
+            display: flex;
+            gap: 20px;
+            max-width: 1000px;
+            margin: 20px auto;
+            padding: 0 15px;
+        }
+
+        main {
+            flex: 3;
+        }
+
+        aside {
+            flex: 1;
+            background-color: #ffd2e1;
+            border: 2px solid #e456a9;
+            border-radius: 8px;
+            padding: 15px;
+            height: fit-content;
+        }
+
+        section {
+            background-color: white;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.15);
         }
 
         h2 {
-            color: #0c0c0c;
-            font-weight: normal;
-            font-size: 20px;
+            color: #ed45b8;
+            margin-top: 0;
         }
 
-        h3 {
-            color: #ca5093;
-            margin-top: 40px;
+        img {
+            max-width: 100%;
+            border-radius: 8px;
         }
 
-        p {
-            max-width: 600px;
-            margin: 20px auto;
-            line-height: 1.6;
+        iframe {
+            max-width: 100%;
+        }
+
+        footer {
+            background-color: #fa5aaf;
+            color: rgb(255, 210, 240);
+            text-align: center;
+            padding: 15px;
+            margin-top: 20px;
+            font-size: 14px;
+        }
+
+        @media (max-width: 700px) {
+            .contenedor {
+                flex-direction: column;
+            }
         }
     </style>
 </head>
 <body>
 
-    <!-- Título principal con el nombre del primer proyecto -->
-    <h1>Desarrollo Web: Postres Dulce Tentación</h1>
+    <!-- Encabezado con el título principal -->
+    <header>
+        <h1>Dulce Tentación</h1>
+        <p>Desarrollo Web: postres con fresas, waffles y crepas</p>
+    </header>
 
-    <!-- Subtítulo con el propósito del proyecto -->
-    <h2>Plataforma para registrar pedidos, productos y ventas de una tienda de postres</h2>
+    <!-- Menú de navegación con enlaces internos -->
+    <nav>
+        <a href="#inicio">Inicio</a>
+        <a href="#quienes-somos">Quiénes Somos</a>
+        <a href="#productos">Productos</a>
+        <a href="#contacto">Contacto</a>
+    </nav>
 
-    <p>
-        Esta es mi primera página web para la asignatura Desarrollo de
-        Aplicaciones Web. La hice con HTML en Visual Studio Code y la
-        publicare en GitHub.
-    </p>
+    <div class="contenedor">
 
-    <!-- Nombre del estudiante -->
-    <h3>Desarrollado por Nahely Aguilar</h3>
+        <!-- Contenido principal -->
+        <main>
+
+            <!-- Sección Inicio -->
+            <section id="inicio">
+                <h2>Inicio</h2>
+                <p>
+                    ¡Bienvenido a Dulce Tentación! Somos un emprendimiento de postres
+                    que prepara fresas con crema, waffles, crepas y otras delicias
+                    para endulzar cualquier momento del día. Esta página web es parte de mi
+                    proyecto de la asignatura Desarrollo de Aplicaciones Web y
+                    muestra cómo presentamos nuestro negocio en internet.
+                </p>
+            </section>
+
+            <!-- Sección Quiénes Somos -->
+            <section id="quienes-somos">
+                <h2>Quiénes Somos</h2>
+                <article>
+                    <p>
+                        Dulce Tentación nació como un pequeño emprendimiento con la
+                        idea de ofrecer postres frescos, bien presentados y a un
+                        precio accesible. Todo empezó preparando fresas con crema
+                        para amigos y familiares, y poco a poco fuimos agregando
+                        waffles, crepas y otros antojos dulces que los clientes
+                        pedían cada vez más. Hoy trabajamos con ingredientes frescos
+                        y seleccionamos cuidadosamente las frutas para que cada
+                        pedido tenga buen sabor y buena calidad. Nuestro objetivo es
+                        que las personas disfruten un momento especial con un postre
+                        hecho con cariño, ya sea para una reunión, un cumpleaños o
+                        simplemente para darse un gusto. Además, queremos crecer
+                        usando herramientas digitales, como este sitio web, para que
+                        más clientes conozcan nuestros productos y puedan contactarnos
+                        fácilmente.
+                    </p>
+                
+                    <img src="fresas con crema.jpg" alt="Fresas con crema de Dulce Tentación" width="500">
+                </article>
+            </section>
+
+            <!-- Sección Productos -->
+            <section id="productos">
+                <h2>Productos</h2>
+                <ul>
+                    <li>Fresas con crema</li>
+                    <li>Waffles con frutas y chocolate</li>
+                    <li>Crepas con toppings</li>
+                    <li>Vasos de helado con toppings</li>
+                    <li>Pedidos mayoristas para cumpleaños y eventos</li>
+                </ul>
+            </section>
+
+            <!-- Video relacionado con el proyecto -->
+            <section id="video">
+                <h2>Video</h2>
+                <p>Mira cómo se preparan postres como los que ofrecemos:</p>
+                <iframe width="560" height="315"
+                    src="https://www.youtube.com/embed/CwzvQaAUZdQ"
+                    title="Video de postres"
+                    frameborder="0"
+                    allowfullscreen>
+                </iframe>
+            </section>
+
+            <!-- Sección Contacto -->
+            <section id="contacto">
+                <h2>Contacto</h2>
+                <p><strong>Correo:</strong> <a href="mailto:dulcetentacion@gmail.com">dulcetentacion@gmail.com</a></p>
+                <p><strong>Teléfono:</strong> 099 306 9395</p>
+                <p><strong>Dirección:</strong> Zaruma, calle Bolívar y calle Sucre</p>
+                <p>
+                    <strong>Redes sociales:</strong>
+                    <a href="https://www.facebook.com" target="_blank">Facebook</a> |
+                    <a href="https://www.instagram.com" target="_blank">Instagram</a> |
+                    <a href="https://www.tiktok.com" target="_blank">TikTok</a>
+                </p>
+            </section>
+
+        </main>
+
+        <!-- Información complementaria -->
+        <aside>
+            <h3>Horarios de atención</h3>
+            <p>Lunes a sábado<br>2:00 pm a 9:00 pm</p>
+            <p>Domingos<br>3:00 pm a 8:00 pm</p>
+            <h3>Promoción</h3>
+            <p>Compra 2 waffles y lleva un vaso de fresas con crema con descuento.</p>
+        </aside>
+
+    </div>
+
+    <!-- Pie de página -->
+    <footer>
+        <p>Desarrollado por Nahely Aguilar | Desarrollo de Aplicaciones Web | 2026</p>
+    </footer>
 
 </body>
 </html>
